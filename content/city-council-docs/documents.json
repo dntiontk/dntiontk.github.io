@@ -1,6 +1,96 @@
 {
-  "len": 1106,
+  "len": 1115,
   "items": [
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/Agenda.pdf",
+      "name": "Agenda.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-agenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/11-09%20SPECIAL%20MEETING/AppendixC.pdf",
+      "name": "AppendixC.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-appendixc.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/Agenda.pdf",
+      "name": "Agenda.pdf",
+      "meeting": {
+        "code": "Unknown",
+        "name": "devlopmentheritagestandingcommittee",
+        "SearchTerms": null
+      },
+      "date": "2026-12-01T00:00:00Z",
+      "rawTitle": "Devlopment & Heritage Standing Committee - Tuesday, December 01, 2026",
+      "fileName": "2026_12_01-UNKNOWN-agenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/ConsolidatedAgenda.pdf",
+      "name": "ConsolidatedAgenda.pdf",
+      "meeting": {
+        "code": "Unknown",
+        "name": "devlopmentheritagestandingcommittee",
+        "SearchTerms": null
+      },
+      "date": "2026-12-01T00:00:00Z",
+      "rawTitle": "Devlopment & Heritage Standing Committee - Tuesday, December 01, 2026",
+      "fileName": "2026_12_01-UNKNOWN-consolidatedagenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/SecondConsolidatedAgenda.pdf",
+      "name": "SecondConsolidatedAgenda.pdf",
+      "meeting": {
+        "code": "Unknown",
+        "name": "devlopmentheritagestandingcommittee",
+        "SearchTerms": null
+      },
+      "date": "2026-12-01T00:00:00Z",
+      "rawTitle": "Devlopment & Heritage Standing Committee - Tuesday, December 01, 2026",
+      "fileName": "2026_12_01-UNKNOWN-secondconsolidatedagenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/WalkervilleHCD-AppendixA.pdf",
+      "name": "WalkervilleHCD-AppendixA.pdf",
+      "meeting": {
+        "code": "Unknown",
+        "name": "devlopmentheritagestandingcommittee",
+        "SearchTerms": null
+      },
+      "date": "2026-12-01T00:00:00Z",
+      "rawTitle": "Devlopment & Heritage Standing Committee - Tuesday, December 01, 2026",
+      "fileName": "2026_12_01-UNKNOWN-walkervillehcd_appendixa.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/NoticeofWithdrawal.pdf",
+      "name": "NoticeofWithdrawal.pdf",
+      "meeting": {
+        "code": "Unknown",
+        "name": "devlopmentheritagestandingcommittee",
+        "SearchTerms": null
+      },
+      "date": "2026-12-01T00:00:00Z",
+      "rawTitle": "Devlopment & Heritage Standing Committee - Tuesday, December 01, 2026",
+      "fileName": "2026_12_01-UNKNOWN-noticeofwithdrawal.pdf"
+    },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/ETPS/11-25/Agenda.pdf",
       "name": "Agenda.pdf",
@@ -15,6 +105,21 @@
       "date": "2026-11-25T00:00:00Z",
       "rawTitle": "Environment, Transportation & Public Safety Standing Committee - Wednesday, November 25, 2026",
       "fileName": "2026_11_25-ETP-agenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/ETPS/11-25/ConsolidatedAgenda.pdf",
+      "name": "ConsolidatedAgenda.pdf",
+      "meeting": {
+        "code": "ETP",
+        "name": "Environment, Transportation & Public Safety Standing Committee",
+        "SearchTerms": [
+          "environmenttransportationpublicsafetystandingcommittee",
+          "environmenttransportationpublicsafetystandingcommitteesittingasthetransitwindsorboardofdirectors"
+        ]
+      },
+      "date": "2026-11-25T00:00:00Z",
+      "rawTitle": "Environment, Transportation & Public Safety Standing Committee - Wednesday, November 25, 2026",
+      "fileName": "2026_11_25-ETP-consolidatedagenda.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/11-23/Agenda.pdf",
@@ -45,6 +150,21 @@
       "date": "2026-11-23T00:00:00Z",
       "rawTitle": "City Council - Monday, November 23, 2026",
       "fileName": "2026_11_23-CC-consolidatedagenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/11-23/FinalConsolidatedAgenda.pdf",
+      "name": "FinalConsolidatedAgenda.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-11-23T00:00:00Z",
+      "rawTitle": "City Council - Monday, November 23, 2026",
+      "fileName": "2026_11_23-CC-finalconsolidatedagenda.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/11-23/In-CameraAgenda.pdf",
@@ -230,8 +350,8 @@
       "fileName": "2026_11_09-DHSC-consolidatedagenda.pdf"
     },
     {
-      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/11-09%20SPECIAL%20MEETING/Minutes%20.pdf",
-      "name": "Minutes .pdf",
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/11-09%20SPECIAL%20MEETING/November%209,%202026%20-%20DHSC%20-%20Minutes%20(Regular).pdf",
+      "name": "November 9, 2026 - DHSC - Minutes (Regular).pdf",
       "meeting": {
         "code": "DHSC",
         "name": "Development & Heritage Standing Committee",
@@ -242,7 +362,7 @@
       },
       "date": "2026-11-09T00:00:00Z",
       "rawTitle": "Development & Heritage Standing Committee - Special Meeting - Monday, November 09, 2026",
-      "fileName": "2026_11_09-DHSC-minutes.pdf"
+      "fileName": "2026_11_09-DHSC-november_9_2026_dhsc_minutes_regular.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/11-09%20SPECIAL%20MEETING/AppendixC.pdf",
