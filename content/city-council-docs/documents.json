@@ -1,5 +1,5 @@
 {
-  "len": 1115,
+  "len": 1121,
   "items": [
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/Agenda.pdf",
@@ -17,6 +17,21 @@
       "fileName": "2026_12_07-CC-agenda.pdf"
     },
     {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/ConsolidatedAgenda.pdf",
+      "name": "ConsolidatedAgenda.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-consolidatedagenda.pdf"
+    },
+    {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/11-09%20SPECIAL%20MEETING/AppendixC.pdf",
       "name": "AppendixC.pdf",
       "meeting": {
@@ -30,6 +45,51 @@
       "date": "2026-12-07T00:00:00Z",
       "rawTitle": "City Council - Monday, December 07, 2026",
       "fileName": "2026_12_07-CC-appendixc.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/WalkervilleHCD-AppendixA.pdf",
+      "name": "WalkervilleHCD-AppendixA.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-walkervillehcd_appendixa.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/StrikingCommitteeAgenda.pdf",
+      "name": "StrikingCommitteeAgenda.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-strikingcommitteeagenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/In-CameraAgenda.pdf",
+      "name": "In-CameraAgenda.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-in_cameraagenda.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/Agenda.pdf",
@@ -66,6 +126,18 @@
       "date": "2026-12-01T00:00:00Z",
       "rawTitle": "Devlopment & Heritage Standing Committee - Tuesday, December 01, 2026",
       "fileName": "2026_12_01-UNKNOWN-secondconsolidatedagenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/FinalConsolidatedAgenda.pdf",
+      "name": "FinalConsolidatedAgenda.pdf",
+      "meeting": {
+        "code": "Unknown",
+        "name": "devlopmentheritagestandingcommittee",
+        "SearchTerms": null
+      },
+      "date": "2026-12-01T00:00:00Z",
+      "rawTitle": "Devlopment & Heritage Standing Committee - Tuesday, December 01, 2026",
+      "fileName": "2026_12_01-UNKNOWN-finalconsolidatedagenda.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/12-01/WalkervilleHCD-AppendixA.pdf",
@@ -165,6 +237,21 @@
       "date": "2026-11-23T00:00:00Z",
       "rawTitle": "City Council - Monday, November 23, 2026",
       "fileName": "2026_11_23-CC-finalconsolidatedagenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/11-23/Minutes%20.pdf",
+      "name": "Minutes .pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-11-23T00:00:00Z",
+      "rawTitle": "City Council - Monday, November 23, 2026",
+      "fileName": "2026_11_23-CC-minutes.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/11-23/In-CameraAgenda.pdf",
