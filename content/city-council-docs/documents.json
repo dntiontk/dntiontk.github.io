@@ -1,5 +1,5 @@
 {
-  "len": 1121,
+  "len": 1124,
   "items": [
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/Agenda.pdf",
@@ -32,6 +32,21 @@
       "fileName": "2026_12_07-CC-consolidatedagenda.pdf"
     },
     {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/FinalConsolidatedAgenda.pdf",
+      "name": "FinalConsolidatedAgenda.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-finalconsolidatedagenda.pdf"
+    },
+    {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/DHSC/11-09%20SPECIAL%20MEETING/AppendixC.pdf",
       "name": "AppendixC.pdf",
       "meeting": {
@@ -60,6 +75,21 @@
       "date": "2026-12-07T00:00:00Z",
       "rawTitle": "City Council - Monday, December 07, 2026",
       "fileName": "2026_12_07-CC-walkervillehcd_appendixa.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/Item11.11-AppendixA-APPROVED.pdf",
+      "name": "Item11.11-AppendixA-APPROVED.pdf",
+      "meeting": {
+        "code": "CC",
+        "name": "City Council",
+        "SearchTerms": [
+          "citycouncil",
+          "citycouncilmeeting"
+        ]
+      },
+      "date": "2026-12-07T00:00:00Z",
+      "rawTitle": "City Council - Monday, December 07, 2026",
+      "fileName": "2026_12_07-CC-item11_11_appendixa_approved.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/12-07/StrikingCommitteeAgenda.pdf",
@@ -192,6 +222,21 @@
       "date": "2026-11-25T00:00:00Z",
       "rawTitle": "Environment, Transportation & Public Safety Standing Committee - Wednesday, November 25, 2026",
       "fileName": "2026_11_25-ETP-consolidatedagenda.pdf"
+    },
+    {
+      "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Standing%20Committees/2026/ETPS/11-25/Minutes%20.pdf",
+      "name": "Minutes .pdf",
+      "meeting": {
+        "code": "ETP",
+        "name": "Environment, Transportation & Public Safety Standing Committee",
+        "SearchTerms": [
+          "environmenttransportationpublicsafetystandingcommittee",
+          "environmenttransportationpublicsafetystandingcommitteesittingasthetransitwindsorboardofdirectors"
+        ]
+      },
+      "date": "2026-11-25T00:00:00Z",
+      "rawTitle": "Environment, Transportation & Public Safety Standing Committee - Wednesday, November 25, 2026",
+      "fileName": "2026_11_25-ETP-minutes.pdf"
     },
     {
       "link": "https://www.citywindsor.ca/documents/city-hall/city-council-meetings/Council-2026/11-23/Agenda.pdf",
